@@ -16,7 +16,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 BASE_DIR = Path(__file__).parent  # code directory (AGENTS.md, skills/, subagents.yaml live here)
-OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "/tmp/outputs")).resolve()
+OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "./outputs")).resolve()
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 tfy_base_url = os.environ["TFY_BASE_URL"]
